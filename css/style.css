@@ -40,7 +40,6 @@ a:hover {
   background-color: var(--card-bg);
   backdrop-filter: blur(8px);
   border: 1px solid rgba(128, 128, 128, 0.3);
-  border-radius: 0.5rem;
   padding: 1rem;
   margin-bottom: 1rem;
   animation: fadeIn 0.4s ease-out;
@@ -76,6 +75,12 @@ a:hover {
     --link: #0000cc;
     --card-bg: #ffffff;
     --card-bg-solid: #ffffff;
+  }
+  body, .card {
+    background-image: none;
+  }
+  .card {
+    border: 2px solid currentColor;
   }
   a {
     text-decoration: underline;
@@ -113,5 +118,19 @@ a:hover {
 }
 
 @media (forced-colors: active) {
-  /* TODO */
+  .card {
+    border: 2px solid CanvasText;
+  }
+  button, .btn {
+    border: 2px solid ButtonText;
+    background-color: ButtonFace;
+    color: ButtonText;
+  }
+  a {
+    color: LinkText;
+  }
+  :focus-visible {
+    outline: 3px solid Highlight;
+    outline-offset: 2px;
+  }
 }
