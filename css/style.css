@@ -1,3 +1,16 @@
+:root {
+  color-scheme: light dark;
+  --bg: #ffffff;
+  --text: #111111;
+  --link: #0044cc;
+}
+body { 
+  background-color: var(--bg); 
+  color: var(--text); 
+}
+a {
+  color: var(--link); 
+}
 @media (min-width: 40em) {
   nav ul { display: flex; flex-direction: row; gap: 1rem; }
 }
@@ -10,8 +23,9 @@
 }
 
 @media (prefers-color-scheme: dark) {
-  :root {
-    /* TODO */
+  :root { --bg: #121212;
+  --text: #eee;
+  --link: #7cc4ff; 
   }
 }
 
