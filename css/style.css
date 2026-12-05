@@ -3,6 +3,8 @@
   --bg: #ffffff;
   --text: #111111;
   --link: #0044cc;
+  --card-bg: rgba(240, 240, 240, 0.7);
+  --card-bg-solid: #f2f2f2;
 }
 
 html {
@@ -35,6 +37,12 @@ a:hover {
 }
 
 .card {
+  background-color: var(--card-bg);
+  backdrop-filter: blur(8px);
+  border: 1px solid rgba(128, 128, 128, 0.3);
+  border-radius: 0.5rem;
+  padding: 1rem;
+  margin-bottom: 1rem;
   animation: fadeIn 0.4s ease-out;
 }
 
@@ -56,6 +64,8 @@ a:hover {
     --bg: #121212;
     --text: #eee;
     --link: #7cc4ff;
+    --card-bg: rgba(30, 30, 30, 0.75);
+    --card-bg-solid: #1e1e1e;
   }
 }
 
@@ -64,6 +74,8 @@ a:hover {
     --bg: #ffffff;
     --text: #000000;
     --link: #0000cc;
+    --card-bg: #ffffff;
+    --card-bg-solid: #ffffff;
   }
   a {
     text-decoration: underline;
@@ -76,6 +88,8 @@ a:hover {
     --bg: #000000;
     --text: #ffffff;
     --link: #80d4ff;
+    --card-bg: #000000;
+    --card-bg-solid: #000000;
   }
 }
 
@@ -92,7 +106,10 @@ a:hover {
 }
 
 @media (prefers-reduced-transparency: reduce) {
-  /* TODO */
+  .card {
+    background-color: var(--card-bg-solid);
+    backdrop-filter: none;
+  }
 }
 
 @media (forced-colors: active) {
