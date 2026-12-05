@@ -16,6 +16,11 @@ body {
   color: var(--text);
 }
 
+img {
+  max-width: 100%;
+  height: auto;
+}
+
 a {
   color: var(--link);
   transition: opacity 0.2s ease;
@@ -133,4 +138,4 @@ a:hover {
     outline: 3px solid Highlight;
     outline-offset: 2px;
   }
-}
+} 
