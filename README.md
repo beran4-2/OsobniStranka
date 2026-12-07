@@ -1,5 +1,5 @@
 # Osobní stránka
-
+https://beran4-2.github.io/OsobniStranka/
 ## Media rules
 
 | Pravidlo | Větev | Co se mění a proč |
